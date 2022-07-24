@@ -4,6 +4,8 @@ from selenium.webdriver.common.by import By
 import random
 import time
 
+import utils.transport
+import utils.session
 def sleep_for_period_of_time():
     limit = random.randint(7,10)
     time.sleep(limit)
